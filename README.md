@@ -74,6 +74,5 @@ Note: 8 rows had a missing price, but 1 was already removed in step 2 because it
 - 17 rows (about 3% of the unique records) were dropped for bad dates or missing prices, so totals understate activity in the period.
 - Only 5 months of data, so trends are indicative, not conclusive.
 - Return handling is simplified: returned rows are zeroed out entirely, with no partial refunds.
-- Data is synthetic and fictional.
 
 

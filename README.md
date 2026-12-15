@@ -3,13 +3,6 @@
 ## 1. Objective
 This task is to compute net sales, gross profit, gross margin % and return rate by month and category for a simulated retail business (Jan to May 2026).
 
-## 2. Files
-| File | Purpose |
-|---|---|
-| retail-sales-raw.csv | Original input, unchanged |
-| task02-sales-analysis.xlsx | Analysis workbook |
-| validation-template.csv | Validation test results |
-
 Workbook sheets: **raw** (untouched copy of input), **clean** (cleaned data plus calculation columns), **analysis** (pivot tables), **log** (cleaning record), **validation** (tests).
 
 ## 3. Tools
